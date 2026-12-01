@@ -12,4 +12,4 @@ Licença informada nas três páginas: Pixabay Content License. Resumo oficial: 
 
 Os arquivos fazem parte da composição audiovisual da pane do jogo. Não são oferecidos como biblioteca independente de efeitos sonoros.
 
-Os três canais tocam durante toda a tela de falha e param ao autorizar continuação ou reiniciar. O controle geral de efeitos sonoros continua sendo respeitado. O chiado e o zumbido sustentam a base contínua enquanto a gravação curta de vidro é repetida.
+Os três canais tocam durante a tela de falha e param no reinício ou ao silenciar os efeitos. Uma rodada expirada fica encerrada. O controle geral de efeitos sonoros continua sendo respeitado. O chiado e o zumbido sustentam a base contínua enquanto a gravação curta de vidro é repetida.

@@ -1,60 +1,48 @@
-# Contexto e continuidade do projeto
+# Contexto e decisões do projeto
 
-**Referência vigente: entrega consolidada de 24/11/2026.** Este documento descreve o projeto sem revelar as soluções. A narrativa integral, as credenciais de interface e o gabarito estão em `acervo/`, incluída no repositório **público** e excluída da saída do site.
+**Referência vigente em 01/12/2026.** Para migrar o trabalho ou iniciar uma conversa em outra conta, use [Retomar em outra conta](CONTINUIDADE.md). Para a solução completa do caso, abra o [guia da equipe](../acervo/equipe/GUIA_DA_EQUIPE.md).
 
-## Objetivo
+## Proposta
 
-Projeto escolar de escape room com investigação presencial e digital. O participante usa um computador fictício para relacionar vestígios físicos e registros, em vez de apenas preencher um questionário. A identidade visual combina roxo, preto, branco, linguagem de computador e falhas de transmissão. A marca de produção é 7set.dev, e a assistente se chama **VIG.IA**.
+**O Arquivo Corrompido** é um escape room escolar de investigação presencial e digital. O incidente fictício ocorre no Repositório Vértice. O grupo cruza vestígios físicos com registros de um computador parcialmente recuperado para explicar o que aconteceu antes do apagamento. A meta é recompensar comparação de fontes e dedução, com um percurso compreensível para públicos diferentes.
 
-O evento informado para a divulgação é **03/12, das 7h às 15h**. Nenhum ano foi acrescentado ao cartaz. O nome da escola aparece em materiais históricos de apresentação; a documentação técnica não presume sala, endereço ou URL ainda não fornecidos.
+O planejamento inicial considerava grupos de 3 a 5 estudantes. A versão atual prevê aproximadamente 20 minutos para tutorial, validade máxima da investigação, cópia da chave e recapitulação, além do tempo de troca e conversa. O cartaz informa **03/12, das 7h às 15h**. Ele não indica ano, sala ou endereço.
 
-## Decisões vigentes
+O nome da assistente é **VIG.IA** e o ambiente é **VIG.IA OS**. A marca é **7set.dev**. A identidade usa roxo, preto, branco, contraste de terminal e falhas de transmissão. A interface de computador é fictícia e a expiração encena o apagamento sem alterar arquivos da máquina.
 
-- Navegação principal como área de trabalho de computador, com atalhos, lixeira, menu iniciar, menu de contexto, janelas e barra de tarefas.
-- A cronologia é uma etapa do app Registros. Orientações da próxima correlação ficam em um arquivo de anotações que evolui com o progresso.
-- Explorador com blocos de prévia e abertura de documentos em janela; chat com mensagens dos dois lados e indicador de digitação.
-- Ícones maiores, barra de tarefas com ícones sem títulos, relógio e memória na própria barra. Posições de atalhos duram somente a sessão, com grade invisível e sem sobreposição.
-- VIG.IA local mais capaz conforme a memória, com caminhos para evidências e orientação ligada à etapa. Acertar sem abrir documentos continua válido.
-- Duração e bônus configuráveis antes do início; seleção de uma ou mais etapas para adaptar o público. Valores voltam ao padrão ao recarregar.
-- Primeiro vídeo obrigatório antes do relógio; replay acessível como MP4 no OS. O vídeo menciona o painel, as pastas e o crachá, sem antecipar soluções.
-- Voz aprovada: Francisca Neural. Tutorial mais curto e com movimento; versão atual de aproximadamente 1min40s.
-- Uma mesma música de suspense em toda a investigação, com redução durante áudio/vídeo. Efeitos de falha contínuos no fim do tempo.
-- Falha final com corrupção, trincas, binários e cursor invisível. Não usar a antiga tela azul nem o título “sinal perdido”.
-- Chave final exibida uma vez por até 30s para copiar no papel; depois, terminal de inserção e reconstituição automática.
-- Seis documentos complementares impressos e jornais com fundo branco. PDF final dos jornais: **três folhas A3, sem cópias extras**. A folha de manchetes permanece entre as três: não houve instrução posterior para removê-la.
-- Cartaz de divulgação final em PNG, com PDF A4 como versão para impressão.
+## Como a versão atual se formou
 
-## Evolução resumida
-
-| Fase | Resultado |
+| Período / frente | Decisão e motivo |
 | --- | --- |
-| Investigação inicial | Definição do caso, personagens, pistas físicas e validações digitais. |
-| Aprimoramento do enigma | Pistas de horário interpretativas, ajuda após erros, código de recuperação e encerramento narrado. |
-| Acessibilidade da condução | Bônus, Enter nos formulários, orientações e seleção de etapas. |
-| Reestruturação aprovada | Troca da página de navegação por área de trabalho e aplicativos do VIG.IA OS. |
-| Som e interação | Cursores próprios, trilha ambiente, janelas, menu iniciar, grade e expiração com corrupção. |
-| Tutorial e impressos | Tutorial com voz aprovada e jornais gerados como imagens com fundo branco em PDF A3. |
-| Fluxo final do participante | Preparação da equipe → boas-vindas → vídeo → OS com contagem → código → reconstituição. |
-| Entrega de 24/11/2026 | Pasta autônoma, documentação reescrita, testes, build estático e configuração GitHub/Vercel. |
+| Concepção escolar | Criar um caso ficcional que dependa de inferir relações, não apenas de encontrar uma senha escrita. Separar autores, colaboradores e responsabilidades. Personagens e retratos da investigação são fictícios. |
+| Pistas e formulários | Confirmar identidade, distinguir acesso físico de digital e ordenar seis eventos antes da conclusão. Aceitar respostas corretas sem impor leitura prévia. Usar documentos indicados e explicações após erro. |
+| Fechamento | Manter conclusão em três campos, chave temporária em papel por 30 s, segunda tela de digitação e recapitulação automática. A recapitulação fica no próprio jogo. |
+| Assistência e dificuldade | A VIG.IA passou de intenções pontuais para orientação contextual com memória progressiva. Permitir escolher entre as 15 combinações de etapas. Implementar bônus configuráveis nas três primeiras etapas e envio por Enter. |
+| Redesenho do OS | Adotar um desktop fictício, ícones, lixeira, grade de arrasto invisível, menus, janelas, explorador com prévias, chat e barra de tarefas. A cronologia permaneceu dentro de Registros. Um arquivo de anotações mostra o objetivo atual e a ajuda no chat cresce conforme a rodada. |
+| Produção física | Painel, crachá e pastas complementam a tela. Seis folhas de documentos incluem pistas e distrações. Jornais em fundo branco para impressão com três folhas A3, sem duplicatas. Cartaz em PNG e A4. |
+| Adaptação audiovisual | Tutorial de cerca de 1min40s com movimento, exemplos sem gabarito, painel, pastas e crachá. Voz Francisca Neural. Mesma trilha de suspense durante a investigação e redução durante áudio/vídeo. |
+| Consolidação e portfólio | Fonte em `public/`, saída estática em `dist/`, documentação, materiais de impressão e acervo versionados. Portfólio público com capa gerada, prints e vídeos. O diretório inicialmente chamado `privado/` passou a `acervo/`. |
+| Alertas e encerramento | Avisos sonoros e visuais em 60/30/15 s, contagem final de 10 s e pane com trincas e cursor invisível. A área de trabalho fica inacessível após o término. Após a recapitulação há parabéns e opção de rever. |
+| Revisão do tutorial e da narração | Atalho reservado para pular, fila dos fragmentos, retomada após o replay e ajuste de volumes. Quatro falas incompletas dentro do MP4 foram recuperadas e as legendas sincronizadas. A recapitulação usa áudio separado. |
+| Atalhos e quiosque | Navegação `Alt+1` a `Alt+4` na ordem dos apps, tentativa de `Win` quando recebido pela página e proteção de navegação durante a sessão. Configuração nativa depende da estação. |
 
-## Fontes de verdade
+## Regras de design que continuam valendo
 
-1. As instruções atuais do responsável pelo projeto orientam novas alterações.
-2. O comportamento entregue pode ser conferido em `public/` e nos testes.
-3. README, `docs/` e o novo guia da equipe descrevem a versão consolidada.
-4. `acervo/historico/` conserva versões anteriores para rastreabilidade. Elas contêm decisões superadas e não devem orientar implementação sem comparação com os itens acima.
+- O lado físico dá contexto e ajuda a deduzir. É possível validar respostas no software sem comprovar a leitura de todos os documentos.
+- O tutorial ensina a usar o desktop e apresenta a missão sem trazer os nomes da solução, imagens reveladoras, a credencial usada, a hora de confronto ou a chave final.
+- A chave fica disponível temporariamente e deve ser passada ao papel. Digitação correta abre a recapitulação automaticamente.
+- A tela final de expiração usa o efeito de arquivos corrompidos, trincas, trechos binários e som contínuo. As versões antigas de tela azul e aviso central "sinal perdido" ficam no histórico.
+- A equipe regula duração, bônus, etapas, narração automática e alertas sonoros na preparação. Essas opções voltam ao padrão quando a página é recarregada. O estado de expiração ou conclusão é um marcador terminal da aba e ainda se mantém.
+- As mudanças de aparência devem parecer parte de um computador fictício, com atalhos e indicadores legíveis. Registros, Arquivos, VIG.IA e Áudios têm funções próprias. Preserve operação por teclado e mensagens de erro específicas.
+- Ao trocar uma pista, revise a narrativa, o catálogo, a ajuda contextual, os registros impressos, as transcrições e a reconstituição que citam o mesmo fato.
 
-Não concatenar novas regras ao fim de um manual antigo mantendo instruções conflitantes no início. Reescreva as seções afetadas e registre a mudança no changelog.
+## O que ler quando houver versões conflitantes
 
-## Continuidade por outra pessoa ou ferramenta
+1. Use a solicitação mais recente do responsável para a tarefa atual.
+2. Confira o comportamento no código de `public/` e nos testes. O [mapa técnico](ARQUITETURA.md) aponta a entrada correspondente.
+3. Para história, gabarito e interpretação de evidências, use o [guia da equipe](../acervo/equipe/GUIA_DA_EQUIPE.md) e compare com `public/data.js`, `public/engine.js` e os arquivos efetivamente referenciados pelo jogo.
+4. Consulte o [acervo](../acervo/README.md) para origens e decisões antigas. Os manuais numerados e as capturas antigas misturam estados superados, como VIGIA/3, tela azul, leitura obrigatória, horários anteriores de aviso e referências a pacotes antigos. Use o [changelog](../CHANGELOG.md) para localizar as mudanças mais recentes.
 
-Comece pelo README, pelo guia do jogo e pela arquitetura. Para alterar o enigma, leia o guia da equipe em `acervo/`. Um clone atualizado do repositório público inclui gabarito documentado, históricos e matrizes de impressão. Apenas pessoas com acesso ao repositório devem consultar esses materiais. Preserve a relação entre narrativa, documentos, horários e reconstituição. O relatório de inventário local registra os arquivos de origem e as novas divisões.
+## Estado para entrega
 
-## Pendências externas à entrega local
-
-O repositório é público para portfólio. Os materiais da equipe e as soluções são disponibilizados como acervo com spoilers.
-- Importar na Vercel e conferir a primeira URL de produção, inclusive permissões da conta.
-- Fazer uma rodada completa no computador da escola e conferir volume, impressão, montagem da sala e tempo real de troca entre grupos.
-- Informar sala/endereço ou instruções adicionais se forem desejados em uma futura edição do cartaz.
-
-O repositório de destino é `https://github.com/rpoless/vig.ia-os-escape-room`. A URL de produção depende da importação na Vercel. O estado de sincronização deve ser conferido no Git, não presumido a partir desta documentação. Evoluções como placar, sincronização entre computadores e respostas protegidas por servidor são novas funcionalidades, fora da arquitetura estática atual.
+O jogo está quase finalizado. A fonte de trabalho é o repositório cuja cópia revisada tem `origin` em `https://github.com/rpoles12/vig.ia-os.git`. Valide separadamente a versão pública do site, o som e a operação na sala. A estação de quiosque e o Filtro de Teclado seguem como configuração do computador. Placar, sincronização de partidas, validação protegida e uma solução nativa de remapeamento são possíveis evoluções, sem escopo aprovado nesta passagem. Veja [pendências e migração](CONTINUIDADE.md#pendências-reais-da-entrega).

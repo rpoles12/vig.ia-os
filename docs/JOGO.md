@@ -1,6 +1,6 @@
 # Guia do jogo · VIG.IA OS
 
-Documento vigente em 24/11/2026. Não contém o gabarito. O guia integral da equipe está em `acervo/equipe/GUIA_DA_EQUIPE.md`, no repositório público e fora do site dos participantes.
+Documento vigente em 01/12/2026. O [guia da equipe](../acervo/equipe/GUIA_DA_EQUIPE.md) contém o gabarito e instruções de operação.
 
 ## Proposta
 
@@ -20,12 +20,13 @@ flowchart TD
   F -->|Última etapa concluída| G[Código por até 30 segundos: anotar no papel]
   G --> H[Tela de inserção do código]
   H -->|Código correto| I[Reconstituição narrada automática]
+  I --> K[Parabéns e opção de rever]
   E -->|Tempo esgotado| J[Tela de corrupção e efeitos contínuos]
 ```
 
-O vídeo inicial dura aproximadamente 100 segundos. Ele não avança a contagem da investigação. A primeira reprodução exige conclusão: a tentativa de avançar o vídeo é revertida, e Esc não libera o desktop. Se houver erro ao carregar a mídia, a tela oferece nova tentativa e retorno à preparação, mantendo o relógio parado.
+O vídeo inicial dura aproximadamente 100 segundos. Ele não avança a contagem da investigação. A primeira reprodução exige conclusão: a tentativa de avançar o vídeo é revertida, e Esc não libera o desktop. Se houver erro ao carregar a mídia, a tela oferece nova tentativa e retorno à preparação, mantendo o relógio parado. A organização dispõe de um salto reservado para ensaios. O procedimento fica no guia da equipe.
 
-Depois da primeira exibição, o mesmo MP4 permanece como atalho e app na área de trabalho. Reabri-lo não pausa nem reinicia a rodada; fechar o app interrompe a reprodução. Se a rodada expirar durante o replay, o vídeo é interrompido para apresentar a falha.
+Depois da primeira exibição, o mesmo MP4 permanece como atalho e app na área de trabalho. Reabri-lo não pausa nem reinicia a rodada; fechar o app interrompe a reprodução. Se houver fragmento tocando, o replay o pausa temporariamente e permite retomar do mesmo ponto ao pausar, fechar ou terminar o vídeo. Se a rodada expirar durante o replay, o vídeo é interrompido para apresentar a falha.
 
 ## Aplicativos
 
@@ -45,13 +46,12 @@ O botão de início reúne aplicativos e ações do OS. O menu de contexto da á
 
 | Atalho | Aplicativo |
 | --- | --- |
-| Win + E | Arquivos |
-| Win + 1 / Alt + 1 | Arquivos |
-| Win + 2 / Alt + 2 | VIG.IA |
-| Win + 3 / Alt + 3 | Registros |
-| Win + 4 / Alt + 4 | Áudios |
+| Alt + 1 / Win + 1 / Win + E | Arquivos |
+| Alt + 2 / Win + 2 | VIG.IA |
+| Alt + 3 / Win + 3 | Registros |
+| Alt + 4 / Win + 4 | Áudios |
 
-Os números seguem a ordem da barra de tarefas. Os atalhos de apps ficam suspensos durante a digitação, em janelas modais e após o encerramento. Se o Windows reservar a tecla Win, use Alt + número. Para preparar uma máquina dedicada, veja [Modo quiosque](QUIOSQUE_WINDOWS.md).
+Os números seguem a ordem da barra de tarefas e os atalhos Alt aparecem nas dicas dos ícones. Os atalhos de apps ficam suspensos durante a digitação, com um diálogo aberto e após o encerramento. As teclas Win dependem de o Windows entregar o evento ao navegador. Use Alt + número como caminho padrão. O bloqueio de Win + L depende da estação. Para preparar uma máquina dedicada, veja [Modo quiosque](QUIOSQUE_WINDOWS.md).
 
 ## Progressão padrão
 
@@ -69,13 +69,13 @@ Se etapas forem desmarcadas pela equipe, elas são puladas automaticamente e o p
 
 ## Assistência progressiva
 
-A VIG.IA é uma personagem e um mecanismo local de orientação. Não acessa a internet nem conhece perguntas fora de sua base. Reconhece variações de escrita, aponta evidências e explica comparações de acordo com a fase. O chat exibe memória e nível de capacidade, sugestões de pergunta e indicador de digitação. As respostas não devem revelar antecipadamente a chave final.
+A VIG.IA é uma personagem e um mecanismo local de orientação. Não acessa a internet nem conhece perguntas fora de sua base. Reconhece variações de escrita, aponta evidências e explica comparações de acordo com a fase. O chat exibe memória e nível de capacidade, sugestões de pergunta e indicador de digitação. As respostas do chat são em texto. Os fragmentos narrados estão no app Áudios. As respostas não devem revelar antecipadamente a chave final.
 
 ## Tempo e som
 
 A duração padrão é 12min30s. O bônus padrão soma 15s uma única vez por acerto nas etapas identidade, acessos e cronologia: máximo de 45s em uma rodada completa. O aviso de acréscimo desaparece sozinho. Conclusões finais não geram bônus. A equipe pode alterar duração, ativar/desativar o bônus e ajustar seu valor antes de iniciar.
 
-Aos 60, 30 e 15 segundos, surgem alertas visuais com sirenes. Nos últimos 10 segundos, o painel mostra a contagem e o relógio marca cada segundo. Os avisos visuais ficam ativos mesmo com os alertas sonoros desligados. A opção de alertas não desliga os efeitos da falha final. A música ambiente é a mesma ao longo da investigação e abaixa quando há voz ou vídeo; o usuário também dispõe dos controles de áudio.
+Aos 60, 30 e 15 segundos, surgem alertas visuais com sirenes. Nos últimos 10 segundos, o painel mostra a contagem e o relógio marca cada segundo. Os avisos visuais ficam ativos mesmo com os alertas sonoros desligados. A opção de alertas não desliga os efeitos da falha final. A música ambiente é a mesma ao longo da investigação e abaixa quando há voz ou vídeo. O usuário também dispõe dos controles de áudio. Os fragmentos automáticos são enfileirados e só avançam ao terminar a faixa anterior. Em rodadas com etapas desmarcadas, as opções manuais de áudio continuam disponíveis conforme o progresso.
 
 Ao terminar o tempo, a corrupção ocupa a tela com fragmentação visual, binários, trincas, efeitos contínuos e cursor invisível. Esc não retorna ao OS. O aviso faz parte da ficção e não altera arquivos do computador. A sessão permanece encerrada ao atualizar a aba. A equipe pode reiniciar para uma nova rodada pelo painel reservado.
 

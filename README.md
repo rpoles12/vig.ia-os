@@ -3,6 +3,8 @@
 <p align="center"><code>Design de experiência</code> · <code>Interfaces</code> · <code>Narrativa interativa</code> · <code>HTML / CSS / JavaScript</code></p>
 <p align="center"><a href="#a-experiência">Projeto</a> · <a href="#por-dentro-do-sistema">Telas</a> · <a href="#vídeos">Vídeos</a> · <a href="#executar-localmente">Executar</a> · <a href="#publicação-na-vercel">Publicação</a></p>
 
+**Vai continuar o desenvolvimento em outra conta?** O [guia de continuidade](docs/CONTINUIDADE.md) traz a versão de referência, os comandos, o dossiê do projeto e um texto para abrir a próxima conversa.
+
 ## A experiência
 
 **O Arquivo Corrompido** é um escape room escolar que conecta uma investigação presencial ao **VIG.IA OS**, um ambiente de computador criado para o jogo. Jornais, um painel de funcionários, pastas e um crachá escondidos na sala se relacionam com documentos, áudios e registros digitais.
@@ -86,13 +88,14 @@ Preparação da equipe → tutorial → área de trabalho → identidade → ace
 
 | Recurso | Comportamento |
 | --- | --- |
-| Relógio | Padrão de 12min30s; começa somente ao terminar o primeiro vídeo. |
+| Relógio | Padrão de 12min30s. Começa ao terminar o tutorial ou após salto autorizado pela equipe. |
 | Bônus | +15s por acerto nas três primeiras etapas, uma vez por etapa; configurável. |
 | Memória | Na rodada completa: 8% → 34% → 67% → 67% → 100%. |
 | Documentos | Catálogo progressivo de 8 até 25 evidências. |
 | Respostas | Enter envia; acertos são aceitos mesmo sem abrir previamente os documentos. |
 | Dificuldade | A equipe pode selecionar quais etapas serão exigidas. |
-| Sessão | Configurações e posições dos atalhos voltam ao padrão ao recarregar. |
+| Sessão | Configurações e posições dos atalhos voltam ao padrão ao recarregar. A mesma aba mantém o estado terminal após expirar ou concluir. |
+| Navegação | Alt+1 a Alt+4 abrem Arquivos, VIG.IA, Registros e Áudios. A configuração para quiosque está documentada. |
 
 ## Executar localmente
 
@@ -149,10 +152,10 @@ O antigo nome `privado/` foi substituído por **`acervo/`**: são materiais púb
 
 ## Documentação e créditos
 
-[Guia do jogo](docs/JOGO.md) · [Arquitetura](docs/ARQUITETURA.md) · [Contexto](docs/CONTEXTO.md) · [Nuvem e portfólio](docs/NUVEM.md) · [Testes](docs/TESTES.md) · [Acervo](acervo/README.md) · [Histórico](CHANGELOG.md).
+[Continuidade](docs/CONTINUIDADE.md) · [Guia do jogo](docs/JOGO.md) · [Arquitetura](docs/ARQUITETURA.md) · [Contexto](docs/CONTEXTO.md) · [Nuvem e portfólio](docs/NUVEM.md) · [Testes](docs/TESTES.md) · [Acervo](acervo/README.md) · [Histórico](CHANGELOG.md).
 
 Trilha: **Long Note One**, Kevin MacLeod, CC BY 4.0. Efeitos de falha: Pixabay. Fontes: Space Grotesk e IBM Plex Mono. Consulte os [créditos e licenças](LICENCAS.md) antes de reutilizar os materiais. Um repositório público não concede, por si só, uma licença geral de reutilização.
 
-O sistema é totalmente cliente: soluções e controles podem ser inspecionados no código. As credenciais da interface são mecanismos de condução do jogo, não autenticação de servidor. Cada aba executa sua própria rodada; não há sincronização de equipes nem persistência do progresso após recarregar.
+O sistema é totalmente cliente: soluções e controles podem ser inspecionados no código. As credenciais da interface são mecanismos de condução do jogo, não autenticação de servidor. Cada aba executa sua própria rodada. Recarregar perde o progresso em andamento. Os marcadores terminais persistem na mesma aba, conforme o [mapa de estados](docs/ARQUITETURA.md#estado-e-tempo).
 
 <p align="center"><sub>7set.dev · O Arquivo Corrompido · Projeto escolar e portfólio de experiência interativa · 2026</sub></p>

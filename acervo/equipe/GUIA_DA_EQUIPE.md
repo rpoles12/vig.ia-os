@@ -1,17 +1,17 @@
 # Guia integral da equipe · contém soluções
 
-Versão consolidada em 24/11/2026. Este guia substitui as orientações operacionais antigas, preservadas em `../historico/`. Não disponibilizar aos participantes.
+Versão de continuidade de 01/12/2026. O [guia para outra conta](../../docs/CONTINUIDADE.md) complementa esta orientação. Reserve este arquivo para quem conduz o jogo. Ele está no acervo público e contém a solução.
 
 ## Preparar a sala e o computador
 
-1. Imprimir os PDFs finais conforme `materiais/impressao/README.md`; montar o painel de funcionários e o crachá. Esconder crachá e pastas na sala sem criar riscos de acesso ou exigir desmontagem de equipamento.
+1. Imprimir os PDFs finais conforme o [guia de impressão](../../materiais/impressao/README.md); montar o painel de funcionários e o crachá. Esconder crachá e pastas na sala sem criar riscos de acesso ou exigir desmontagem de equipamento.
 2. Disponibilizar os jornais como ponto de partida da investigação, com papel e caneta para o código final.
 3. Abrir o site ou `public/index.html`, conferir tela, mouse, teclado e som. Se houver possibilidade de falha de internet, manter toda a pasta `public/` localmente.
 4. Na preparação, clicar na engrenagem. Login **admin**, senha **verset.dev**.
 5. Definir duração, bônus, etapas, narração inicial e avisos sonoros; salvar. Padrão: **12min30s**, bônus de **15s**, quatro etapas, narração e alertas ativados.
 6. Avançar da preparação para as boas-vindas e entregar o computador ao grupo. O clique dos participantes em **Iniciar** reproduz o tutorial e libera áudio. O relógio só começa quando o vídeo termina.
 
-As configurações duram até recarregar a página; não são uma preferência permanente da máquina. Os limites da interface são até 180min59s e bônus de até 300s por etapa. Deve haver pelo menos uma etapa selecionada.
+As configurações duram até recarregar a página. O reinício pelo painel limpa a investigação e reaproveita as opções em memória para o grupo seguinte. Recarga após expiração ou conclusão mantém o estado terminal na aba. Para iniciar outra rodada, use o painel da equipe. Os limites da interface são até 180min59s e bônus de até 300s por etapa. Deve haver pelo menos uma etapa selecionada.
 
 ## Condução e controles
 
@@ -19,7 +19,7 @@ Na tela de boas-vindas ou durante a primeira exibição do tutorial, pressione *
 
 Os participantes devem usar documentos, painel, pastas, crachá, áudios e VIG.IA. Não é preciso consultar tudo, e não há bloqueio de resposta por leitura de documento. A IA pode indicar onde procurar e como comparar informações; sua capacidade cresce com a memória.
 
-O atalho **Ctrl+Shift+O** abre o acesso do operador. Credencial: **7SET-OPERACAO**. O painel permite controle da contagem e reinício. Após o encerramento, o reinício prepara uma nova rodada. O reinício exige confirmação no próprio botão e retorna à preparação, limpando progresso e o primeiro vídeo. Confira duração e seleção de etapas antes de entregar a próxima sessão. Recarregar restaura os padrões.
+O atalho **Ctrl+Shift+O** abre o acesso do operador. Credencial: **7SET-OPERACAO**. O painel permite controle da contagem e reinício. Após o encerramento, o reinício prepara uma nova rodada. O reinício exige confirmação no próprio botão e retorna à preparação, limpando progresso e o primeiro vídeo. Confira duração e seleção de etapas antes de entregar a próxima sessão. Reiniciar pelo painel preserva as opções em memória. Recarregar restaura os padrões das opções.
 
 As credenciais estão no código do navegador: servem para condução escolar, não para segurança real. Não use senhas pessoais nem apresente esses controles como autenticação protegida.
 
@@ -106,6 +106,14 @@ Na rodada padrão: memória 8/34/67/67/100; catálogo 8/23/24/25. Identidade, ac
 Reservar aproximadamente **20 minutos mais troca e conversa** para tutorial, investigação no limite, bônus, anotação e reconstituição. O tempo de investigação configurado não inclui o primeiro tutorial nem a reconstituição final. O grupo pode concluir antes.
 
 Se o tempo terminar, a corrupção continua com som e cursor invisível. Esc não devolve o desktop. A equipe pode iniciar uma nova rodada pelo painel de operador. Se o grupo perder a anotação da chave, a interface não reapresenta o código; qualquer ajuda é uma decisão de condução do responsável.
+
+## Teste rápido da estação e troca de grupo
+
+1. Abra a versão atual em Edge ou Chrome. Na Vercel, compare o commit do deploy. Offline, use a pasta `public/` completa correspondente à revisão.
+2. Ouça o tutorial completo. Confira as cenas dos aplicativos, da VIG.IA, dos próximos passos e da anotação da chave. Se aparecer dúvida de áudio, registre qual mídia e em que momento. Veja a [produção audiovisual](../contexto/CONTINUIDADE_COMPLETA.md#produção-audiovisual-e-arquivos-de-origem).
+3. Na rodada de ensaio, teste acerto rápido na identidade enquanto o primeiro fragmento toca. O segundo deve esperar. Depois teste pausa e retorno ao fechar o replay do tutorial.
+4. Na conclusão, teste o código, o começo e o fim da recapitulação, a tela de parabéns e o botão de rever. Para testar expiração, use uma segunda rodada curta e confira Esc, cursor, som e possibilidade de reiniciar pelo painel.
+5. Para o próximo grupo, entre no painel, escolha reiniciar e confirme no próprio botão. Confira a duração, o bônus, as etapas e o volume antes de voltar à abertura. Use Alt+1 a Alt+4. Se a escola exigir bloquear Win+L, confira a estação com a TI usando o [guia do quiosque](../../docs/QUIOSQUE_WINDOWS.md).
 
 ## Conferência presencial
 

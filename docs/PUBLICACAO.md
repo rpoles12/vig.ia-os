@@ -1,6 +1,6 @@
 # GitHub → Vercel
 
-Viabilidade conferida em 24/11/2026 nas documentações oficiais da [Vercel](https://vercel.com/docs/builds/configure-a-build) e do [GitHub](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
+Orientação revisada em 01/12/2026 conforme a configuração versionada. Consulte [build da Vercel](https://vercel.com/docs/builds/configure-a-build) e [limites do GitHub](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
 
 ## O que está preparado
 
@@ -10,7 +10,7 @@ O site é estático: HTML, CSS, JavaScript e mídia local. A Vercel aceita a imp
 
 ## 1. Conferir localmente
 
-Abra o terminal na raiz **o-arquivo-corrompido**, onde estão `package.json` e `vercel.json`:
+Abra o terminal na raiz do clone, onde estão `package.json` e `vercel.json`.
 
 ```bash
 npm ci
@@ -23,13 +23,13 @@ Abra `http://127.0.0.1:4173`. Confira o vídeo inicial, um documento, um fragmen
 
 ## 2. Enviar pelo GitHub Desktop
 
-O destino é o repositório público de portfólio [rpoless/vig.ia-os-escape-room](https://github.com/rpoless/vig.ia-os-escape-room). Os materiais de produção são públicos e o acervo contém spoilers do jogo.
+O remoto `origin` da cópia revisada é [rpoles12/vig.ia-os](https://github.com/rpoles12/vig.ia-os). A branch local é `main`. Confirme `git remote -v` porque o endereço antigo `rpoless/vig.ia-os-escape-room` pode aparecer em guias históricos. O acervo público contém spoilers do jogo.
 
-1. Selecione a cópia local `vig.ia-os-escape-room` em Documents/GitHub no GitHub Desktop.
+1. Selecione a raiz da cópia ativa no GitHub Desktop. A pasta local pode conservar o nome `vig.ia-os-escape-room`, enquanto o clone novo costuma se chamar `vig.ia-os`.
 2. Revise as alterações, crie o commit e use **Push origin**.
 3. Confira no GitHub se aparecem o README, os prints, os vídeos e a pasta `acervo/`.
 
-Não é necessário tornar o repositório privado. A pasta `acervo/` e os ZIPs de fontes são versionados normalmente; apenas caches, temporários, saídas geradas e credenciais reais ficam ignorados. A pasta do Desktop anteriormente usada foi movida pelo responsável para esta cópia local; use o repositório atual.
+Não é necessário tornar o repositório privado. A pasta `acervo/` e os ZIPs de fontes são versionados normalmente; apenas caches, temporários, saídas geradas e credenciais reais ficam ignorados. Use a cópia que tem o remoto e o código atuais. Pacotes anteriores do Desktop e `output/` servem como referência de produção.
 
 ## 3. Importar na Vercel
 
@@ -40,13 +40,13 @@ Não é necessário tornar o repositório privado. A pasta `acervo/` e os ZIPs d
 5. Não adicione variáveis de ambiente: esta versão não usa nenhuma.
 6. Faça o deploy e teste a URL gerada no computador da escola.
 
-As opções disponíveis e cotas dependem da conta. Publicar em uma conta ou criar o repositório não foi executado por esta organização local.
+A URL de produção e o vínculo da Vercel não foram verificados na documentação de 01/12/2026. Se o projeto já existir, confira **Settings → Git**, a branch de produção e **Domains** antes de alterar a integração. Para outra conta, confirme permissões no GitHub e na Vercel. Veja [migração](CONTINUIDADE.md#se-a-outra-conta-for-de-desenvolvimento-github-ou-vercel).
 
 ## 4. Conferir a primeira URL
 
 - `/` apresenta a preparação da rodada.
-- O primeiro vídeo termina antes de o tempo começar.
-- Documentos, áudio, cursores e a reconstituição carregam sem erro.
+- O tutorial de 100 s termina antes de o tempo começar. Verifique a versão atual pelas quatro falas restauradas e confirme que o replay abre o mesmo MP4.
+- Documentos, áudio, cursores e a reconstituição carregam sem erro. Confira os atalhos Alt e a expiração na estação real.
 - Tentar `/README.md`, `/materiais/` ou `/acervo/` não fornece os arquivos da entrega local.
 - Em **Deployments**, a produção corresponde ao commit esperado. Previews de branches servem para revisão antes de levar mudanças à produção.
 
@@ -63,7 +63,7 @@ Edite os arquivos de `public/`, execute testes e build, faça commit e push. A i
 | 404 na página inicial | Root Directory na raiz e Output Directory `dist`; build deve terminar com sucesso. |
 | Vídeo ou áudio sem som | Clique real em Iniciar, volume do navegador/Windows, permissões e arquivo completo no Git. |
 | Documento funciona no Windows e falha na Vercel | Verifique maiúsculas/minúsculas; execute `npm run check`. |
-| Alteração não aparece | Aguarde o deploy concluir, abra a URL do deploy novo e recarregue; evite atualizar durante uma rodada. |
+| Alteração não aparece | Compare o commit do deploy ao commit esperado. Abra a URL da implantação nova, confira os arquivos em `public/` e recarregue antes de entregar a estação a outro grupo. |
 | Configuração voltou ao padrão | Comportamento esperado ao recarregar; prepare a sessão antes de cada grupo. |
 | Sem internet na escola | Use a cópia completa de `public/` localmente; visitar uma vez o site não garante cache offline. |
 | Guia da equipe não veio no clone | Confira se foi enviado o commit que inclui `acervo/` e se a cópia está na branch `main` atualizada. |
